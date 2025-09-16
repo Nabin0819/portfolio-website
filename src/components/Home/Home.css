@@ -1,0 +1,59 @@
+.home {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding-top: 80px; /* To offset fixed navbar */
+
+  /* Overlay for better text visibility */
+  background-color: rgba(0, 0, 50, 0.6);
+  background-blend-mode: multiply;
+}
+
+.home__profile img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+
+  /* Blue layered border using box-shadow */
+  border: 3px solid transparent;
+  box-shadow:
+    0 0 0 3px #1e3a8a,    /* blue shade 1 */
+    0 0 10px 5px #3b82f6; /* brighter blue glow */
+
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.home__name {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #60a5fa; /* soft sky blue */
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px #3b82f6aa;
+}
+
+.home__tagline {
+  font-size: 1.3rem;
+  font-weight: 300;
+  max-width: 400px;
+  margin-bottom: 2rem;
+  color: #cbd5e1; /* lighter blue-gray */
+  text-shadow: 0 0 6px #1e40afaa;
+}
+
+.home__scroll {
+  position: absolute;
+  bottom: 20px;
+  font-size: 0.9rem;
+  color: #93c5fd; /* soft light blue */
+  opacity: 0.8;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 5px #1e3a8a99;
+}

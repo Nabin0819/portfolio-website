@@ -1,0 +1,73 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  z-index: 100;
+  font-family: 'Poppins', sans-serif;
+  color: #60a5fa; /* soft sky blue */
+}
+
+.navbar__logo a {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #3b82f6; /* bright blue */
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* subtle hover effect instead of constant glow */
+.navbar__logo a:hover {
+  color: #60a5fa;
+}
+
+.navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__links li a {
+  color: #e0e7ff; /* light bluish white */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar__links li a:hover,
+.navbar__links li a.active {
+  color: #3b82f6; /* highlight on hover and active */
+  text-shadow: 0 0 8px #3b82f6cc;
+}
+
+.navbar__btn {
+  padding: 0.5rem 1.5rem;
+  border: 1.5px solid #3b82f6; /* bright blue border */
+  border-radius: 6px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar__btn:hover {
+  background-color: #3b82f6;
+  color: #e0e7ff;
+  cursor: pointer;
+  box-shadow: 0 0 15px #3b82f6aa;
+}
+
+/* Navbar scrolled effect */
+.navbar--scrolled {
+  background-color: rgba(255, 255, 255, 0.15); /* semi-transparent white */
+  backdrop-filter: blur(8px); /* subtle glass effect */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+}

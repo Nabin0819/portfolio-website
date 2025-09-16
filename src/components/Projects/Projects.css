@@ -1,0 +1,108 @@
+/* Full-width background for the Projects section */
+.projects-section {
+  width: 100%;
+  padding: 5rem 0;
+  background: 
+    linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), 
+    url('../../assets/dark-texture.jpg') center/cover no-repeat;
+  background-attachment: fixed; /* subtle parallax */
+}
+
+/* Centered container for projects */
+.projects {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Project grid */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  justify-content: center; /* center the grid inside container */
+  justify-items: center;   /* center each card */
+}
+
+/* Individual project card */
+.projects__card {
+  background-color: rgba(30, 41, 59, 0.85);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 15px #3b82f6aa;
+  transition: transform 0.3s ease;
+  width: 350px; /* fix width to match grid minmax */
+}
+
+.projects__card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image container */
+.projects__image-container {
+  height: 200px;
+  overflow: hidden;
+}
+
+.projects__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.projects__card:hover .projects__image {
+  transform: scale(1.05);
+}
+
+/* Content */
+.projects__content {
+  padding: 1.5rem;
+}
+
+.projects__card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #60a5fa;
+}
+
+.projects__description {
+  margin-bottom: 1.5rem;
+  color: #cbd5e1;
+}
+
+/* Technology tags */
+.projects__tech {
+  background-color: #1e3a8a;
+  color: #93c5fd;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+
+/* Links */
+.projects__link {
+  color: #60a5fa;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.projects__link:hover {
+  color: #93c5fd;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .projects__card {
+    width: 100%;
+    max-width: 400px;
+  }
+}
